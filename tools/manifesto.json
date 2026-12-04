@@ -43,6 +43,12 @@
     "slug": "harness2",
     "slugs_anteriores": []
   },
+  "50-Conteudo/Site/Site - Lançamento do portal Zaboo Games.md": {
+    "destino": "posts/lancamento-portal-zaboo-games.md",
+    "sha256": "f61b5eb218ed1db05e7e6dcb4044bd1d4e5111f96578e0d1eb6f08444fc36cf0",
+    "slug": "lancamento-portal-zaboo-games",
+    "slugs_anteriores": []
+  },
   "50-Conteudo/Site/Site - Shih Tzudoku com Claude Code.md": {
     "destino": "posts/shihtzudoku-com-claude-code.md",
     "sha256": "beb69708c8dc3f57fab903007d4d2f7adfdb73438be484abfc7271256319716a",
