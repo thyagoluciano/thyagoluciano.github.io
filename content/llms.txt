@@ -18,6 +18,8 @@ Site pessoal com textos sobre inteligência artificial, engenharia de software e
 
 ## Games
 
+- [Shih Tzu Paths](https://thyagoluciano.com.br/games/shih-tzu-paths): Puzzle de ligar caminhos com Shih Tzus: 160 níveis, desafio diário e editor de fases. Como foi feito com IA, a reprovação da Apple e o que aprendi.
+- [CapiJump Pro](https://thyagoluciano.com.br/games/capijump-pro): Arcade vertical de saltos com a capivara Capi: 5 mundos e 50 fases. Como foi feito com IA, o que deu errado na publicação e o que ainda falta testar.
 - [ZeroDay](https://thyagoluciano.com.br/games/zeroday): Jogo cooperativo no navegador em que o time de tecnologia defende a produção contra vulnerabilidades. Por que criei, a stack, as IAs e como criar sua head.
 
 ## Páginas

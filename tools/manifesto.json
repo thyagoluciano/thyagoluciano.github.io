@@ -12,6 +12,12 @@
     "slug": "course2brain-transformando-cursos-online-em-notas-conectadas-no-obsidian",
     "slugs_anteriores": []
   },
+  "50-Conteudo/Site/Projeto - CapiJump Pro.md": {
+    "destino": "games/capijump-pro.md",
+    "sha256": "e5d503543245f9473939b4ad03998522f36e8db64c66b342ea0a58cfc61ecde9",
+    "slug": "capijump-pro",
+    "slugs_anteriores": []
+  },
   "50-Conteudo/Site/Projeto - Course2Brain.md": {
     "destino": "ferramentas/course2brain.md",
     "sha256": "5e94a3c376b00d02a5e0a81fdeaa72ba218f4042957d9f6a7169b41a6e67ed1e",
@@ -28,6 +34,12 @@
     "destino": "ferramentas/omnidesk.md",
     "sha256": "3d5b85347a68a10f0d35fb2d2335c37d8ff81bb843ab8e0749bdbf3c6e9a5d4c",
     "slug": "omnidesk",
+    "slugs_anteriores": []
+  },
+  "50-Conteudo/Site/Projeto - Shih Tzu Paths.md": {
+    "destino": "games/shih-tzu-paths.md",
+    "sha256": "ae7fedcf97258684dfcb2d92abb5af03ae6a639ce66156ca1ca3107ca4776f94",
+    "slug": "shih-tzu-paths",
     "slugs_anteriores": []
   },
   "50-Conteudo/Site/Projeto - ZeroDay.md": {
