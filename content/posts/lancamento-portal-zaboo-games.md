@@ -13,10 +13,6 @@ tipo: post
 capa: assets/538d48ea-zaboogames-capa.png
 ---
 
-# Lancei o portal Zaboo Games
-
-![[assets/538d48ea-zaboogames-capa.png|Logo da Zaboo Games e o mascote Zaboo cercado de cartas, dados e um controle]]
-
 Hoje coloquei no ar o [zaboogames.com](https://zaboogames.com), o portal da Zaboo Games. É o lugar onde reúno os jogos que estou desenvolvendo com ajuda de inteligência artificial, como forma de aprender e experimentar. Ele tem três partes: jogos para jogar no navegador, artigos sobre esses jogos e os apps que já publiquei no Google Play e na App Store.
 
 <p><a class="external" href="https://zaboogames.com/pt/play/"><strong>Jogar no navegador</strong></a></p>
