@@ -20,7 +20,7 @@ SecondBrain/                           thyagoluciano.com.br/
 
 | Item | Mac |
 |---|---|
-| Vault | `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/SecondBrain` |
+| Vault | `/Users/thyagoluciano/Developer/projetos/obsidian/SecondBrain` |
 | Repositório do site | `~/Claude/Projects/Thyago Luciano/thyagoluciano.com.br` (esta pasta) |
 | Repositório no GitHub | `github.com/thyagoluciano/thyagoluciano.com.br` (público) |
 

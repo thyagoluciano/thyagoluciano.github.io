@@ -186,7 +186,7 @@ npm ci
 Informe onde está o vault em `tools/config.toml` (fora do Git):
 
 ```toml
-vault = "~/Library/Mobile Documents/iCloud~md~obsidian/Documents/SecondBrain"
+vault = "/Users/thyagoluciano/Developer/projetos/obsidian/SecondBrain"
 ```
 
 Alternativas: variável de ambiente `SB_VAULT` ou a opção `--vault` do exportador.
