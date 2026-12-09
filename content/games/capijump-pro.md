@@ -3,7 +3,7 @@ title: CapiJump Pro
 description: 'Arcade vertical de saltos com a capivara Capi: 5 mundos e 50 fases. Como foi feito com IA, o que deu errado na publicação e o que ainda falta testar.'
 date: '2026-12-04'
 published: '2026-12-04'
-modified: '2026-12-04'
+modified: '2026-12-09'
 tags:
 - games
 - gamedev
@@ -13,14 +13,14 @@ gerado: true
 tipo: game
 capa: assets/5ddf8a31-capijump-pro-capa.webp
 genero: Arcade de plataforma
-plataformas: Android
+plataformas: Android, iOS
 ---
 
 O CapiJump Pro é um arcade vertical para celular. Você guia o Capi, uma capivara aventureira, por plataformas que sobem pela tela. Ele pula sozinho a cada plataforma pisada, e você decide para que lado ir, colhe laranjas e desvia da gangue do Barão Carcará, que roubou as Laranjas Douradas.
 
-É o terceiro jogo da Zaboo Games nas lojas e o primeiro que não é puzzle. Foi feito com IA, como os outros, para aprender e experimentar, e está no Google Play. A versão para iPhone ainda não saiu. Neste texto eu conto como o jogo funciona, como foi feito, o que deu errado na publicação e o que ainda não testei.
+É o terceiro jogo da Zaboo Games nas lojas e o primeiro que não é puzzle. Foi feito com IA, como os outros, para aprender e experimentar, e está no Google Play e na App Store. Neste texto eu conto como o jogo funciona, como foi feito, o que deu errado na publicação e o que ainda não testei.
 
-[![[assets/e1ad5e03-shihtzudoku-google-play-badge.png|180]]](https://play.google.com/store/apps/details?id=com.zaboogames.capiJumpPro)
+[![[assets/e1ad5e03-shihtzudoku-google-play-badge.png|180]]](https://play.google.com/store/apps/details?id=com.zaboogames.capiJumpPro) [![[assets/02ae3ec8-shihtzudoku-app-store-badge.png|160]]](https://apps.apple.com/br/app/capijump-pro/id6842192441)
 
 A [ficha do jogo no portal](https://zaboogames.com/apps/capijump-pro/) tem as capturas de tela e os documentos de privacidade e suporte.
 

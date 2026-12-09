@@ -14,7 +14,7 @@
   },
   "50-Conteudo/Site/Projeto - CapiJump Pro.md": {
     "destino": "games/capijump-pro.md",
-    "sha256": "e5d503543245f9473939b4ad03998522f36e8db64c66b342ea0a58cfc61ecde9",
+    "sha256": "963accf7b5cfe2ad33c566f36cca5c97df5ed657181f77f64e5ca1912fcb75f5",
     "slug": "capijump-pro",
     "slugs_anteriores": []
   },
@@ -57,7 +57,7 @@
   },
   "50-Conteudo/Site/Site - Lançamento do portal Zaboo Games.md": {
     "destino": "posts/lancamento-portal-zaboo-games.md",
-    "sha256": "96fdc237543b9008370a9a4e23049adc55eb801b21b6dd7448ff8d4e71cb3cc9",
+    "sha256": "c89091f8d01d56df7381866ebf490308ba9f5c5af98a43e6abf3becd88de755d",
     "slug": "lancamento-portal-zaboo-games",
     "slugs_anteriores": []
   },

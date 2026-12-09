@@ -46,7 +46,7 @@ Os dois puzzles também existem como aplicativos de celular, e há um terceiro j
 
 - **Shih Tzudoku:** 400 níveis em 8 mundos e um desafio diário. Está no [Google Play](https://play.google.com/store/apps/details?id=com.thyagoluciano.shihtzudoku) e na [App Store](https://apps.apple.com/us/app/shih-tzudoku/id6822452624).
 - **Shih Tzu Paths:** 160 níveis em 16 mundos, 365 desafios diários e um editor de fases. Está no [Google Play](https://play.google.com/store/apps/details?id=br.com.tatubolagames.shihtzupaths) e na [App Store](https://apps.apple.com/us/app/shih-tzu-paths/id6831713846).
-- **CapiJump Pro:** um arcade vertical em que a capivara sobe por 5 mundos e 50 fases, com um chefe no fim de cada mundo. Está no [Google Play](https://play.google.com/store/apps/details?id=com.zaboogames.capiJumpPro). A versão para iPhone ainda não saiu.
+- **CapiJump Pro:** um arcade vertical em que a capivara sobe por 5 mundos e 50 fases, com um chefe no fim de cada mundo. Está no [Google Play](https://play.google.com/store/apps/details?id=com.zaboogames.capiJumpPro) e na [App Store](https://apps.apple.com/br/app/capijump-pro/id6842192441).
 
 Os três são gratuitos, com anúncios entre as fases, e têm uma compra única que remove os anúncios.
 
@@ -79,6 +79,5 @@ A stack é a que eu já usava: TypeScript, React, Next.js no portal, Astro no si
 
 - **Contas, moedas e ranking** já estão ligados. É possível criar uma conta, juntar moedas (virtuais, sem valor em dinheiro) e aparecer no ranking, mas os jogos continuam funcionando sem login.
 - **As salas online dependem de gente por perto.** Por isso as arenas e as mesas se completam com robôs quando há poucos jogadores, e os robôs aparecem identificados como robôs.
-- **A versão de iPhone do CapiJump Pro** ainda está por vir.
 
 Se você jogar, me conta o que achou, principalmente o que travou ou ficou confuso. Os contatos estão em [zaboogames.com/contato](https://zaboogames.com/contato/).
