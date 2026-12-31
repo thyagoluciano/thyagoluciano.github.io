@@ -22,6 +22,10 @@ Site pessoal com textos sobre inteligência artificial, engenharia de software e
 - [CapiJump Pro](https://thyagoluciano.com.br/games/capijump-pro): Arcade vertical de saltos com a capivara Capi: 5 mundos e 50 fases. Como foi feito com IA, o que deu errado na publicação e o que ainda falta testar.
 - [ZeroDay](https://thyagoluciano.com.br/games/zeroday): Jogo cooperativo no navegador em que o time de tecnologia defende a produção contra vulnerabilidades. Por que criei, a stack, as IAs e como criar sua head.
 
+## Radar
+
+- [VoxCPM2](https://thyagoluciano.com.br/radar/voxcpm2): Modelo aberto que cria e clona vozes em português. Requisitos, preços de cada lugar para rodar, instalação e uma skill para baixar.
+
 ## Páginas
 
 - [Sobre](https://thyagoluciano.com.br/sobre): Quem é Thyago Luciano, os temas que estuda e como entrar em contato.

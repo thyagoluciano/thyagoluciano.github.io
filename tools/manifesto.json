@@ -12,6 +12,12 @@
     "slug": "course2brain-transformando-cursos-online-em-notas-conectadas-no-obsidian",
     "slugs_anteriores": []
   },
+  "50-Conteudo/Site/Ferramenta - VoxCPM2.md": {
+    "destino": "radar/voxcpm2.md",
+    "sha256": "35108a84d936ddde6a2e6c6560fb3ed5b5cfae05e794ded46f93fc99f8d264e7",
+    "slug": "voxcpm2",
+    "slugs_anteriores": []
+  },
   "50-Conteudo/Site/Projeto - CapiJump Pro.md": {
     "destino": "games/capijump-pro.md",
     "sha256": "963accf7b5cfe2ad33c566f36cca5c97df5ed657181f77f64e5ca1912fcb75f5",
